@@ -1,0 +1,1 @@
+This is an App created using RxSwift, MVVM-C covered with unit tests
